@@ -104,7 +104,7 @@ These frames are rendered by Jumpcut itself, exactly as they appear in the expor
 | **Windows** | Windows 10 or 11, 64-bit |
 | **FFmpeg** | Downloaded on first start (about 110 MB) to `%LOCALAPPDATA%\Programs\FFmpeg` and kept up to date. Other apps that use the same folder share it. |
 | **Transcripts** (optional) | Whisper, installed from the app when you want it: about 4.7 GB with the libraries for an NVIDIA graphics card, about 3.2 GB without (it then runs on the processor, more slowly). Goes to `%LOCALAPPDATA%\Programs\Whisper`. |
-| **Claude** (optional) | [Claude Code](https://claude.com/claude-code) (the app can install it) and your own Anthropic API key from [console.anthropic.com](https://console.anthropic.com), added in **Settings › Claude**. Anthropic bills its use per token. |
+| **Claude** (optional) | [Claude Code](https://claude.com/claude-code) (the app can install it) and your own Anthropic API key from [platform.claude.com](https://platform.claude.com/keys/api-keys), added in **Settings › Claude**. Anthropic bills its use per token. |
 
 ## Install
 
